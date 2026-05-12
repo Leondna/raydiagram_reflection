@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Single Ray Diagram: Seeing a Mirror Image</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="topbar">
+      <div>
+        <h1>Seeing a Mirror Image: Single Ray Diagram</h1>
+        <p class="subtitle">Build the ray diagram one step at a time: image → virtual ray → real rays → incident ray arrows.</p>
+      </div>
+      <div class="progressBox" aria-live="polite">
+        <span id="stepCounter">Step 1 of 4</span>
+        <div class="progress"><div id="progressFill"></div></div>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <aside class="panel">
+        <h2 id="stepTitle">Step 1: Locate the image</h2>
+        <p id="stepInstruction"></p>
+
+        <div class="tipBox">
+          <strong>Key idea</strong>
+          <p id="keyIdea"></p>
+        </div>
+
+        <div class="controls">
+          <button id="prevBtn" type="button">Back</button>
+          <button id="nextBtn" type="button">Next step</button>
+          <button id="resetBtn" type="button" class="secondary">Reset</button>
+        </div>
+
+        <div class="toggles">
+          <label><input id="labelsToggle" type="checkbox" checked /> Labels</label>
+          <label><input id="constructionToggle" type="checkbox" checked /> Construction hints</label>
+        </div>
+
+        <div class="checkBox">
+          <h3>Self-check</h3>
+          <button id="checkBtn" type="button" class="secondary">Check this step</button>
+          <p id="feedback" aria-live="polite"></p>
+        </div>
+      </aside>
+
+      <section class="canvasWrap">
+        <canvas id="rayCanvas" width="980" height="620" aria-label="Interactive mirror ray diagram"></canvas>
+        <div class="caption" id="caption"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
